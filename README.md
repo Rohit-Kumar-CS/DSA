@@ -8,7 +8,7 @@ This repository contains my practice problems, implementations, and notes in **C
 
 ## 📂 Repository Structure
 
-```
+```   
 DSA/
 │
 ├── 📁 in C++
